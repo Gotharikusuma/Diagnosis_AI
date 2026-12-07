@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kusuma Health · Private symptom intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="#"><span class="brand-mark">K</span><span>KUSUMA <small>HEALTH</small></span></a><div class="header-tools"><span class="secure"><i></i> Private · educational use</span><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme"><span class="theme-icon">☾</span><span class="theme-label">Dark mode</span></button></div></header>
+  <main id="app">
+    <section id="landing" class="view active"><div class="eyebrow">A considered first step</div><h1>Clarity for the<br><em>way you feel.</em></h1><p class="lede">A calm, clinician-informed symptom intake that turns everyday uncertainty into a clearer next step.</p><div class="actions"><button class="btn btn-primary" id="beginBtn">Begin assessment <span>↗</span></button><button class="btn btn-ghost" id="demoBtn">Load demo case</button></div><div class="disclaimer"><span>◈</span><div><strong>Important health notice</strong><p>Vela is an educational wellness tool, not a diagnosis or a substitute for professional medical care. If you feel seriously unwell, contact local emergency services.</p></div></div><div class="trust-row"><span>Designed with clinical restraint</span><span>•</span><span>No account required</span><span>•</span><span>Approx. 3 minutes</span></div></section>
+    <section id="wizard" class="view"><div class="wizard-top"><div class="eyebrow">Private intake <span id="stepLabel">01 / 06</span></div><div class="progress"><span id="progressBar"></span></div></div><div id="wizardContent"></div></section>
+    <section id="synthesis" class="view synthesis"><div class="orb"><span></span><span></span><span></span></div><div class="eyebrow">Your report is being prepared</div><h2>Creating your<br><em>care summary.</em></h2><p id="synthesisStatus">Evaluating symptom timeline…</p><div class="synthesis-track"><span></span></div><div class="synthesis-note">This usually takes a few seconds. Your report will open automatically when it is ready.</div></section>
+    <section id="report" class="view"><div id="reportContent"></div></section>
+  </main>
+  <footer><span>KUSUMA HEALTH</span><span>© 2026 Kusuma Gothari · For educational purposes only</span></footer>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
